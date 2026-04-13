@@ -1,0 +1,8 @@
+fastapi==0.118.0
+uvicorn[standard]==0.23.2
+symspellpy==6.7.0
+language-tool-python==3.0.0
+nltk==3.9.0
+python-docx==0.8.11
+pdfminer.six==20240706
+python-multipart==0.0.6
